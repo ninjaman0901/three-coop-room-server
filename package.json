@@ -1,0 +1,33 @@
+{
+  "name": "three-coop-room-server",
+  "version": "0.1.0",
+  "description": "Lightweight WebSocket co-op room server for Three.js / WebGL games with strict LAN binding, room codes, token reconnect, and heartbeat cleanup.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/server.mjs",
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "bin": {
+    "three-coop-room-server": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "websocket",
+    "coop",
+    "multiplayer",
+    "room-server",
+    "lan"
+  ],
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
